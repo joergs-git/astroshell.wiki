@@ -1,4 +1,4 @@
-# Enhanced AstroShell Dome Driver
+# Enhanced AstroShell Dome Driver and Lunatico Cloudwatcher Solo Network integration
 
 Important: see also the [Readme](https://github.com/joergs-git/astroshell/blob/main/README.md) for some more information about it
 
