@@ -10,5 +10,6 @@ I don't use it at all as I don't see any advantages specially of some flaws in t
 So I prefered using some shell-scripts with curl instead.
 
 
-![](https://github.com/joergs-git/astroshell/blob/main/astroshell-dome.png)
+![](
+![](https://github.com/joergs-git/astroshell/blob/main/astroshelldome-frontend.png)
 ![](https://github.com/joergs-git/astroshell/blob/main/dome.jpeg)
