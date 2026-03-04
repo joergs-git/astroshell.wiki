@@ -104,5 +104,6 @@ All v4.0 features were lab-tested on real hardware with a structured 13-step tes
 
 The Cloudwatcher Solo is constantly checking if the dome is available and responding and also checking if it's open or closed and if after rain-alert the dome is closed within around 2-3 minutes after issueing this command. So all in all not much missing. The whole setup is running since a year with a lot of openings and closings and astro photo sessions. Even if the windows computer is "freezing" or shutting down, I don't have to worry about rainy clouds as all worked super smoothly. With v4.0, I also don't have to worry about frozen domes in winter anymore.
 
-![](https://github.com/joergs-git/astroshell/blob/main/astroshelldome-frontend.png)
+![](https://github.com/joergs-git/astroshell/blob/main/astroshell-domecontrollerv4.png)
+![](https://github.com/joergs-git/astroshell/blob/main/astroshell-domecontrollerrev4-details.png)
 ![](https://github.com/joergs-git/astroshell/blob/main/dome.jpeg)
